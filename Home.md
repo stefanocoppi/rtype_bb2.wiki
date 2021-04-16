@@ -8,7 +8,7 @@ The purpose of this project is to create a video game belonging to the "side scr
 
 Commodore Amiga 1200 & 4000, with AGA chipset and 1MB Chip RAM.
 
-[Tools](https://bitbucket.org/stefano_coppi1973/rtype_bb2/wiki/Tools)
+[Tools](https://github.com/stefanocoppi/rtype_bb2/wiki/tools)
 
 [Development Diary](https://bitbucket.org/stefano_coppi1973/rtype_bb2/wiki/Development%20Diary)
 
