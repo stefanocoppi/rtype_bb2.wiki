@@ -24,7 +24,7 @@ loops through all the aliens
 In the following picture is shown a diagram of the player ship states:
 
 
-![Ship state diagram.png](https://bitbucket.org/repo/x9x6rqK/images/1001223288-Ship%20state%20diagram.png)
+![Ship state diagram.png](images/Ship%20state%20diagram.png)
 
 In **"Active"** state the player can control the ship using the joystick, moving around the screen and firing. When there is a collision between the ship and an enemy or a bullet, the ship switches to the **"Hit"** state. In this state, the player can not control the ship and the ship explodes. When the explosion animation ends, the ship goes into **"Invulnerable"** state, in which the player can control the ship, but the ship can not collide with enemies and bullets and the ship is flashing. After a given amount of time (i.e. 5 seconds), the ship returns in the Active state.
 
