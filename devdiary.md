@@ -33,13 +33,13 @@ In **"Active"** state the player can control the ship using the joystick, moving
 
 The player ship explosion animation uses the following 7 frames:
 
-![expl03.png](https://bitbucket.org/repo/x9x6rqK/images/1940485811-expl03.png)
+![expl03.png](images/expl03.png)
 
 Each frame size is 32x30 pixels, 4 bitplanes.
 
 Here is a preview of the animation:
 
-![expl03.gif](https://bitbucket.org/repo/x9x6rqK/images/2719990444-expl03.gif)
+![expl03.gif](images/expl03.gif)
 
 In the following video you can see the ship explosion:
 
