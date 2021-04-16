@@ -10,6 +10,8 @@ Commodore Amiga 1200 & 4000, with AGA chipset and 1MB Chip RAM.
 
 [Tools](https://github.com/stefanocoppi/rtype_bb2/wiki/tools)
 
-[Development Diary](https://github.com/stefanocoppi/rtype_bb2/wiki/devdiary)
+## Development Diary
+
+[15/04/2021](https://github.com/stefanocoppi/rtype_bb2/wiki/devdiary20210415)
 
 [Roadmap](https://github.com/stefanocoppi/rtype_bb2/wiki/roadmap)
