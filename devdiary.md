@@ -43,4 +43,4 @@ Here is a preview of the animation:
 
 In the following video you can see the ship explosion:
 
-[![](http://img.youtube.com/vi/unZHGnRiImg/0.jpg)](http://www.youtube.com/watch?v=unZHGnRiImg "Ship explosion")
+[![](http://img.youtube.com/vi/unZHGnRiImg/1.jpg)](http://www.youtube.com/watch?v=unZHGnRiImg "Ship explosion")
