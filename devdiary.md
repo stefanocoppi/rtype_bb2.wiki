@@ -42,5 +42,5 @@ Here is a preview of the animation:
 ![expl03.gif](images/expl03.gif)
 
 In the following video you can see the ship explosion:
-[Play video](https://youtu.be/unZHGnRiImg)
+
 [![](http://img.youtube.com/vi/unZHGnRiImg/0.jpg)](http://www.youtube.com/watch?v=unZHGnRiImg "Click to play video")
